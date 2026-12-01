@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import Button from "@/components/Button";
 import TextLink from "@/components/TextLink";
 import CtaBand from "@/components/CtaBand";
@@ -32,7 +33,7 @@ export default async function CaseStudy({ params }) {
       </section>
 
       <section className="container" data-reveal>
-        <ProjectCover project={project} index={index} />
+        <ProjectCover project={project} index={index} eager />
         <dl className="meta-grid">
           <div><dt>Client</dt><dd>{project.client}</dd></div>
           <div><dt>Year</dt><dd>{project.year}</dd></div>
@@ -56,6 +57,26 @@ export default async function CaseStudy({ params }) {
       <section className="section-s container case-block" data-reveal>
         <h2>The challenge</h2>
         <p className="lead">{project.challenge}</p>
+      </section>
+
+      <section className="container case-images" aria-label="Project images" data-reveal>
+        {project.caseImages.map((image, imageIndex) => (
+          <div className="case-image" key={imageIndex}>
+            {image ? (
+              <Image
+                src={image.src}
+                alt={image.alt}
+                fill
+                sizes="(max-width: 48rem) 100vw, (max-width: 80rem) 50vw, 580px"
+              />
+            ) : (
+              <div className="case-image-placeholder">
+                <span>Project image {String(imageIndex + 1).padStart(2, "0")}</span>
+                <span>Image coming soon</span>
+              </div>
+            )}
+          </div>
+        ))}
       </section>
 
       <section className="section container">

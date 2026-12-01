@@ -2,6 +2,18 @@
   {
     "slug": "ordit",
     "title": "Ordit: Order Editor",
+    "image": "/getordit-cover.png",
+    "imageAlt": "Ordit order editor website",
+    "caseImages": [
+      {
+        "src": "/projects/ordit/ordit-case-study1.png",
+        "alt": "Ordit's self-service order editing portal"
+      },
+      {
+        "src": "/projects/ordit/ordit-case-study2.png",
+        "alt": "Ordit's earnings dashboard and order update email"
+      }
+    ],
     "tagline": "Self-serve post-purchase order editing built directly into Shopify.",
     "category": "Shopify app development",
     "meta": {
@@ -67,6 +79,18 @@
   {
     "slug": "by-the-mountain",
     "title": "By The Mountain",
+    "image": "/by-the-mountain-cover.webp",
+    "imageAlt": "By The Mountain storefront",
+    "caseImages": [
+      {
+        "src": "/projects/bythemountain/btm-case-study1.webp",
+        "alt": "By The Mountain juice product page on a laptop"
+      },
+      {
+        "src": "/projects/bythemountain/btm-case-study2.webp",
+        "alt": "By The Mountain storefront on a laptop"
+      }
+    ],
     "tagline": "A clean, custom Shopify storefront for a Kashmiri cold-pressed juice brand.",
     "category": "Shopify development",
     "meta": {
@@ -133,6 +157,15 @@
   {
     "slug": "alpha-eduworld",
     "title": "Alpha Eduworld",
+    "image": "/alpha-eduworld-cover.webp",
+    "imageAlt": "Alpha Eduworld website",
+    "caseImages": [
+      null,
+      {
+        "src": "/projects/alpha-eduworld/alpha-eduworld-cs2.webp",
+        "alt": "Alpha Eduworld admin dashboard"
+      }
+    ],
     "tagline": "A centralized web platform automating global medical university admissions.",
     "category": "Full-stack web application",
     "meta": {
@@ -198,6 +231,16 @@
   {
     "slug": "loov",
     "title": "Loov",
+    "caseImages": [
+      {
+        "src": "/projects/loov/loov-case-study1.webp",
+        "alt": "Loov AI companion chat interface"
+      },
+      {
+        "src": "/projects/loov/loov-case-study2.webp",
+        "alt": "Loov character creation form"
+      }
+    ],
     "tagline": "A bespoke AI companion platform with long-term memory and custom avatars.",
     "category": "AI and full-stack development",
     "meta": {

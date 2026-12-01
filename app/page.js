@@ -6,6 +6,10 @@ import ProjectCard from "@/components/ProjectCard";
 import CtaBand from "@/components/CtaBand";
 import { services } from "@/data/services";
 import { projects } from "@/data/projects";
+import { testimonials } from "@/data/testimonials";
+
+const statement =
+  "We combine strategy, design and engineering so the things we build look sharp and work hard.";
 
 export default function Home() {
   const featured = projects.slice(0, 3);
@@ -13,7 +17,19 @@ export default function Home() {
   return (
     <>
       <section className="hero container">
-        <h1>Digital products built to perform.</h1>
+        <div className="hero-stage">
+          <h1>
+            <span className="hero-line">Digital products </span>
+            <span className="hero-line">
+              built to perform<span className="volt-dot">.</span>
+            </span>
+          </h1>
+          <div className="hero-art" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </div>
+        </div>
         <div className="hero-foot">
           <p className="lead">SEO, Shopify and custom software for ambitious businesses.</p>
           <div className="actions">
@@ -22,11 +38,6 @@ export default function Home() {
               View our work
             </Button>
           </div>
-        </div>
-        <div className="hero-art" aria-hidden="true">
-          <span />
-          <span />
-          <span />
         </div>
       </section>
 
@@ -52,7 +63,39 @@ export default function Home() {
       </section>
 
       <section className="statement section container">
-        <p data-reveal>We combine strategy, design and engineering so the things we build look sharp and work hard.</p>
+        <p>
+          {statement.split(" ").map((word, index) => (
+            <span key={index} className="statement-word" style={{ "--i": index }}>
+              {word}{" "}
+            </span>
+          ))}
+        </p>
+      </section>
+
+      <section className="testimonials section" aria-labelledby="testimonials-title">
+        <div className="container">
+          <div className="section-heading" data-reveal>
+            <h2 id="testimonials-title">Good work, good people.</h2>
+            <p className="lead">A few words from the people we&apos;ve worked with.</p>
+          </div>
+          <div className="testimonial-grid">
+            {testimonials.map((testimonial) => (
+              <figure className="testimonial-card" key={testimonial.name} data-reveal>
+                <span className="testimonial-mark" aria-hidden="true">&ldquo;</span>
+                <blockquote>
+                  <p>{testimonial.quote}</p>
+                </blockquote>
+                <figcaption className="testimonial-person">
+                  <div>
+                    <strong>{testimonial.name}</strong>
+                    <span>{testimonial.company ? `${testimonial.role} · ${testimonial.company}` : testimonial.role}</span>
+                  </div>
+                  <time dateTime={testimonial.date}>{testimonial.dateLabel}</time>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
       </section>
 
       <CtaBand />

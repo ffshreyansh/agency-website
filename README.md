@@ -36,3 +36,35 @@ launch, configure rate limiting or bot protection at your hosting provider for
 - Replace the temporary Goodform Studio name and site metadata with the agency's real details.
 - Update case-study content in `public/works.json`; the work listing, home page, and detail routes are generated from it.
 - Configure ZeptoMail and test delivery to your inbox; add contact details and a booking link if needed. The form does not book calls.
+
+## Project imagery
+
+Set a project's `image` and `imageAlt` in `public/works.json` for its showcase
+cover. Projects without an image use the typographic cover. Each case study has
+two image slots; to populate them, add a `caseImages` array to the project:
+
+```json
+"caseImages": [
+  { "src": "/project-detail-1.webp", "alt": "Description of the first image" },
+  { "src": "/project-detail-2.webp", "alt": "Description of the second image" }
+]
+```
+
+Place the image files in `public`. Add more entries for additional images, or
+use `null` for a slot that is not ready yet.
+
+### Image sizes
+
+- **Showcase and case-study cover:** use one landscape image per project, ideally
+  2400 x 1600 pixels (3:2). The same cover appears in differently shaped
+  featured cards, regular cards, and case-study headers. These use
+  `object-fit: cover`, so no single aspect ratio can avoid cropping at every screen size.
+  Keep the important content near the centre and away from the edges. Set
+  `imagePosition` in the project data (for example, `"top"` or `"50% 30%"`)
+  to adjust the crop.
+- **Case-study detail images:** use 2400 x 1800 pixels (4:3) for each slot.
+  The slots stay 4:3 on desktop and mobile. Other aspect ratios are displayed
+  without cropping, with space around the image.
+
+WebP is recommended for smaller files; PNG is useful for crisp interface
+screenshots. Next.js serves appropriately sized variants to different devices.
