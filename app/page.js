@@ -1,4 +1,6 @@
+import Link from "next/link";
 import Button from "@/components/Button";
+import ArrowIcon from "@/components/ArrowIcon";
 import TextLink from "@/components/TextLink";
 import SectionHeading from "@/components/SectionHeading";
 import ServiceRow from "@/components/ServiceRow";
@@ -53,12 +55,29 @@ export default function Home() {
       <section className="section container">
         <div className="section-split" data-reveal>
           <h2>Selected work.</h2>
-          <TextLink href="/work">All projects</TextLink>
+          {/* <TextLink href="/work">All projects</TextLink> */}
         </div>
-        <div className="project-grid">
+        <div className="project-grid project-grid-featured">
           {featured.map((project, index) => (
-            <ProjectCard key={project.slug} project={project} index={index} size={index === 0 ? "large" : "regular"} />
+            <ProjectCard key={project.slug} project={project} index={index} />
           ))}
+          <article className="project-card" data-reveal>
+            <Link href="/work" className="project-link">
+              <div className="project-media">
+                <div className="cover project-more-cover" data-variant="2">
+                  <span className="cover-orbit" aria-hidden="true" />
+                  <span className="cover-top">All projects</span>
+                  <h3 className="cover-name">Explore all work.</h3>
+                </div>
+                <span className="project-open" aria-hidden="true">
+                  <ArrowIcon size={22} />
+                </span>
+              </div>
+              <div className="project-body">
+                <p>See the rest of our projects and case studies.</p>
+              </div>
+            </Link>
+          </article>
         </div>
       </section>
 

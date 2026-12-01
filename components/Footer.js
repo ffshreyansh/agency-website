@@ -19,7 +19,7 @@ export default function Footer() {
             </Link>
           ))}
         </nav>
-        <p className="footer-legal">{site.legalName} is a temporary name.</p>
+        <p className="footer-legal">2026 . Copyright @{site.legalName}.</p>
       </div>
     </footer>
   );

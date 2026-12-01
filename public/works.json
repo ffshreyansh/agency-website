@@ -2,6 +2,8 @@
   {
     "slug": "ordit",
     "title": "Ordit: Order Editor",
+    "coverImg": "/WhytechXOrdit.png",
+    "coverAlt": "Whytech and Ordit",
     "image": "/getordit-cover.png",
     "imageAlt": "Ordit order editor website",
     "caseImages": [
@@ -79,6 +81,7 @@
   {
     "slug": "by-the-mountain",
     "title": "By The Mountain",
+    "coverImg": "/WhytechBTM.png",
     "image": "/by-the-mountain-cover.webp",
     "imageAlt": "By The Mountain storefront",
     "caseImages": [
@@ -157,10 +160,15 @@
   {
     "slug": "alpha-eduworld",
     "title": "Alpha Eduworld",
+    "coverImg": "/WhytechAlpha.png",
+
     "image": "/alpha-eduworld-cover.webp",
     "imageAlt": "Alpha Eduworld website",
     "caseImages": [
-      null,
+      {
+        "src": "/projects/alpha-eduworld/alpha-eduworld-cs1.webp",
+        "alt": "Alpha Eduworld admin dashboard"
+      },
       {
         "src": "/projects/alpha-eduworld/alpha-eduworld-cs2.webp",
         "alt": "Alpha Eduworld admin dashboard"
@@ -231,6 +239,7 @@
   {
     "slug": "loov",
     "title": "Loov",
+    "coverImg": null,
     "caseImages": [
       {
         "src": "/projects/loov/loov-case-study1.webp",

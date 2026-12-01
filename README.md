@@ -40,7 +40,9 @@ launch, configure rate limiting or bot protection at your hosting provider for
 ## Project imagery
 
 Set a project's `image` and `imageAlt` in `public/works.json` for its showcase
-cover. Projects without an image use the typographic cover. Each case study has
+cover. Set `coverImg` and `coverAlt` to use a different image on its case-study
+page; otherwise it uses the showcase image. Projects without an image use the
+typographic cover. Each case study has
 two image slots; to populate them, add a `caseImages` array to the project:
 
 ```json
@@ -55,10 +57,10 @@ use `null` for a slot that is not ready yet.
 
 ### Image sizes
 
-- **Showcase and case-study cover:** use one landscape image per project, ideally
-  2400 x 1600 pixels (3:2). The same cover appears in differently shaped
-  featured cards, regular cards, and case-study headers. These use
-  `object-fit: cover`, so no single aspect ratio can avoid cropping at every screen size.
+- **Showcase cover:** use one landscape image per project, ideally
+  2400 x 1800 pixels (4:3) for the selected-work cards. Those cards show the
+  entire image, with space around images of other aspect ratios. The work listing
+  and case-study headers use `object-fit: cover`, so they may crop the image.
   Keep the important content near the centre and away from the edges. Set
   `imagePosition` in the project data (for example, `"top"` or `"50% 30%"`)
   to adjust the crop.

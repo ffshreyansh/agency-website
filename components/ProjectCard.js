@@ -3,12 +3,12 @@ import Link from "next/link";
 import ArrowIcon from "./ArrowIcon";
 
 // Shows the project image when there is one, otherwise the typographic cover.
-export function ProjectCover({ project, index = 0, sizes = "(max-width: 1280px) 100vw, 1184px", eager = false, alt }) {
-  if (project.image) {
+export function ProjectCover({ project, index = 0, sizes = "(max-width: 1280px) 100vw, 1184px", eager = false, alt, src = project.image }) {
+  if (src) {
     return (
       <div className="cover cover-image">
         <Image
-          src={project.image}
+          src={src}
           alt={alt ?? project.imageAlt ?? ""}
           fill
           sizes={sizes}

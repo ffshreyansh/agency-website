@@ -33,7 +33,13 @@ export default async function CaseStudy({ params }) {
       </section>
 
       <section className="container" data-reveal>
-        <ProjectCover project={project} index={index} eager />
+        <ProjectCover
+          project={project}
+          index={index}
+          eager
+          src={project.coverImg ?? project.image}
+          alt={project.coverImg ? (project.coverAlt ?? `${project.name} case study cover`) : project.imageAlt}
+        />
         <dl className="meta-grid">
           <div><dt>Client</dt><dd>{project.client}</dd></div>
           <div><dt>Year</dt><dd>{project.year}</dd></div>

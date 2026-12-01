@@ -3,6 +3,8 @@ import works from "../public/works.json";
 export const projects = works.map((work) => ({
   slug: work.slug,
   name: work.title,
+  coverImg: work.coverImg,
+  coverAlt: work.coverAlt,
   image: work.image,
   imageAlt: work.imageAlt,
   imagePosition: work.imagePosition,
