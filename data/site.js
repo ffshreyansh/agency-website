@@ -1,7 +1,7 @@
 // Temporary identity: replace with the agency's real details.
 export const site = {
-  name: "Whytech",
-  legalName: "WhyTech Digital",
+  name: "foxMarkup",
+  legalName: "foxmarkup",
   tagline: "Digital products built to perform.",
   email: "", // add a real address to show it on the contact page
   nav: [

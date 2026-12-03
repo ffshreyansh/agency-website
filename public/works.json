@@ -100,11 +100,7 @@
       "client": "By The Mountain",
       "year": "2026",
       "timeline": "8 weeks",
-      "services": [
-        "Shopify development",
-        "Custom theme design",
-        "SEO"
-      ],
+      "services": ["Shopify development", "Custom theme design", "SEO"],
       "liveUrl": "https://bythemountain.com"
     },
     "overview": "By The Mountain sources fruit from high-altitude Kashmiri orchards for their preservative-free cold-pressed juices. We translated a rough Figma wireframe into a heavily customized, mobile-first Shopify storefront that feels as clean and honest as the product.",
@@ -145,13 +141,7 @@
       "Fast-loading, mobile-first experience tailored for Instagram-driven traffic.",
       "Complete backend operations including discount logic, reviews, and SEO metadata."
     ],
-    "builtWith": [
-      "Shopify",
-      "Liquid",
-      "HTML5",
-      "CSS",
-      "Breeze Checkout"
-    ],
+    "builtWith": ["Shopify", "Liquid", "HTML5", "CSS", "Breeze Checkout"],
     "nextProject": {
       "slug": "alpha-eduworld",
       "title": "Alpha Eduworld"
@@ -180,11 +170,7 @@
       "client": "Alpha Eduworld",
       "year": "2024",
       "timeline": "3 weeks",
-      "services": [
-        "Full-stack development",
-        "Web design",
-        "SEO architecture"
-      ],
+      "services": ["Full-stack development", "Web design", "SEO architecture"],
       "liveUrl": "https://alphaeduworld.com"
     },
     "overview": "Alpha Eduworld places thousands of students in medical universities across 20+ countries. We built a centralized Next.js web application to replace scattered spreadsheets and automate student onboarding, agent pipelines, financial ledgers, and SEO content.",
@@ -225,12 +211,7 @@
       "Provided full pipeline transparency for partner agents and real-time tracking for students.",
       "Enabled the team to publish and update SEO-friendly country pages without developer help."
     ],
-    "builtWith": [
-      "Next.js",
-      "TypeScript",
-      "MongoDB",
-      "Tailwind CSS"
-    ],
+    "builtWith": ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS"],
     "nextProject": {
       "slug": "loov",
       "title": "Loov"
@@ -256,11 +237,7 @@
       "client": "Loov",
       "year": "2025",
       "timeline": "6 weeks",
-      "services": [
-        "Full-stack engineering",
-        "AI integration",
-        "Web design"
-      ],
+      "services": ["Full-stack engineering", "AI integration", "Web design"],
       "liveUrl": "https://www.loov.ai"
     },
     "overview": "Loov is an AI-driven platform where users create, customize, and chat with intelligent digital companions. We built a scalable full-stack application combining custom AI personalities, dynamic avatar generation, and context-aware memory.",
@@ -317,4 +294,6 @@
       "title": "Ordit: Order Editor"
     }
   }
+  
 ]
+
