@@ -17,13 +17,13 @@ export default function ServicePage({
   slug,
   title,
   description,
-  overview,
-  included,
-  whyItMatters,
-  steps,
+  overview = [],
+  included = [],
+  whyItMatters = [],
+  steps = [],
   stepsTitle = "How we work",
-  related,
-  faqs,
+  related = [],
+  faqs = [],
   ctaTitle = "Ready to get started?",
   ctaDescription = "Tell us about your project and we'll reply with a clear recommendation.",
 }) {
@@ -31,8 +31,18 @@ export default function ServicePage({
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.whytechdigital.com/" },
-      { "@type": "ListItem", position: 2, name, item: `https://www.whytechdigital.com/${slug}/` },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.whytechdigital.com/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name,
+        item: `https://www.whytechdigital.com/${slug}/`,
+      },
     ],
   };
 
@@ -48,7 +58,9 @@ export default function ServicePage({
       <section className="bg-soft py-12 md:py-[72px]">
         <div className="mx-auto max-w-[1200px] px-5 md:px-8">
           <Eyebrow>{name}</Eyebrow>
-          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">Overview</h2>
+          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">
+            Overview
+          </h2>
           <div className="max-w-[760px]">
             {overview.map((text, i) => (
               <p key={i} className="mt-3.5 text-[17px] text-muted">
@@ -63,7 +75,9 @@ export default function ServicePage({
       <section className="py-12 md:py-[72px]">
         <div className="mx-auto max-w-[1200px] px-5 md:px-8">
           <Eyebrow>{name}</Eyebrow>
-          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">What&apos;s included</h2>
+          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">
+            What&apos;s included
+          </h2>
           <div className="mt-8 grid gap-[18px] md:grid-cols-3">
             {included.map((item) => (
               <div
@@ -90,28 +104,37 @@ export default function ServicePage({
       </section>
 
       {/* Why It Matters */}
-      <section className="bg-soft py-12 md:py-[72px]">
-        <div className="mx-auto max-w-[1200px] px-5 md:px-8">
-          <Eyebrow>{name}</Eyebrow>
-          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">Why it matters</h2>
-          <div className="max-w-[760px]">
-            {whyItMatters.map((text, i) => (
-              <p key={i} className="mt-3.5 text-[17px] text-muted">
-                {text}
-              </p>
-            ))}
+      {whyItMatters.length > 0 && (
+        <section className="bg-soft py-12 md:py-[72px]">
+          <div className="mx-auto max-w-[1200px] px-5 md:px-8">
+            <Eyebrow>{name}</Eyebrow>
+            <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">
+              Why it matters
+            </h2>
+            <div className="max-w-[760px]">
+              {whyItMatters.map((text, i) => (
+                <p key={i} className="mt-3.5 text-[17px] text-muted">
+                  {text}
+                </p>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* How We Work */}
       <section className="py-12 md:py-[72px]">
         <div className="mx-auto max-w-[1200px] px-5 md:px-8">
           <Eyebrow>{name}</Eyebrow>
-          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">How we work</h2>
+          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">
+            How we work
+          </h2>
           <div className="mt-8 grid gap-[18px] [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
             {steps.map((step, i) => (
-              <div key={step} className="border-t-2 border-ink pt-[18px] text-[15.5px] text-ink-2">
+              <div
+                key={step}
+                className="border-t-2 border-ink pt-[18px] text-[15.5px] text-ink-2"
+              >
                 <span className="mb-2.5 block font-heading text-[13px] font-semibold text-cyan-ink">
                   0{i + 1}
                 </span>
@@ -126,7 +149,9 @@ export default function ServicePage({
       <section className="py-12 md:py-[72px]">
         <div className="mx-auto max-w-[1200px] px-5 md:px-8">
           <Eyebrow>Related services</Eyebrow>
-          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">Explore more.</h2>
+          <h2 className="text-[26px] font-semibold text-ink md:text-[32px]">
+            Explore more.
+          </h2>
           <div className="mt-8 flex flex-wrap gap-2.5">
             {related.map((item) => (
               <Link
